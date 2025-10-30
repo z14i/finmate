@@ -1,0 +1,52 @@
+{
+  "account": {
+    "title": "إدارة حسابك ⚙️",
+    "description": "قم بإدارة إعدادات حسابك وتفضيلاتك وأمانك من مكان واحد.",
+    "firstName": "الاسم الأول",
+    "firstNamePlaceholder": "محمد",
+    "lastName": "الاسم الأخير",
+    "lastNamePlaceholder": "الزعبي",
+    "phoneNumber": "رقم الهاتف",
+    "phoneNumberPlaceholder": "أدخل رقم الهاتف",
+    "phoneNumberDescription": "يرجى إدخال رقم هاتف نشط",
+    "workPosition": "المسمى الوظيفي",
+    "workPositionPlaceholder": "مهندس برمجيات",
+    "company": "الشركة",
+    "companyPlaceholder": "شركة التقنية",
+    "updateButton": "تحديث الحساب",
+    "updating": "جاري التحديث...",
+    "loading": "جاري تحميل معلومات الحساب...",
+    "success": "تم تحديث الحساب بنجاح",
+    "validation": {
+      "firstNameMin": "يجب أن لا يقل الاسم الأول عن حرفين.",
+      "lastNameMin": "يجب أن لا يقل الاسم الأخير عن حرفين.",
+      "phoneNumberValid": "يرجى إدخال رقم هاتف صحيح.",
+      "workPositionMin": "يجب أن لا يقل المسمى الوظيفي عن حرفين.",
+      "companyMin": "يجب أن لا يقل اسم الشركة عن حرفين."
+    }
+  },
+  "security": {
+    "title": "تغيير كلمة المرور 🔒",
+    "description": "حافظ على أمان حسابك باستخدام كلمة مرور قوية وفريدة.",
+    "currentPassword": "كلمة المرور الحالية",
+    "currentPasswordPlaceholder": "أدخل كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "newPasswordPlaceholder": "أدخل كلمة المرور الجديدة",
+    "newPasswordDescription": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل وتحتوي على أحرف كبيرة وصغيرة وأرقام.",
+    "confirmPassword": "تأكيد كلمة المرور الجديدة",
+    "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور الجديدة",
+    "updateButton": "تحديث كلمة المرور",
+    "updating": "جاري التحديث...",
+    "success": "تم تحديث كلمة المرور بنجاح",
+    "validation": {
+      "currentPasswordRequired": "كلمة المرور الحالية مطلوبة.",
+      "passwordMin": "يجب أن تكون كلمة المرور الجديدة 8 أحرف على الأقل.",
+      "confirmPasswordRequired": "يرجى تأكيد كلمة المرور.",
+      "passwordsMismatch": "كلمتا المرور غير متطابقتين."
+    }
+  },
+  "Account": "الحساب",
+  "Security": "الأمان",
+  "title": "إدارة حسابك ⚙️",
+  "description": "قم بإدارة إعدادات حسابك وتفضيلاتك وأمانك من مكان واحد."
+}

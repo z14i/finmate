@@ -1,0 +1,19 @@
+{
+  "jumpBackIn": {
+    "title": "Jump Back In",
+    "description": "Find your recent used templates here"
+  },
+  "templateRecommendations": {
+    "title": "Templates Recommendations",
+    "description": "Choose from expert-built templates to start your project."
+  },
+  "breadcrumbs": {
+    "home": "Home"
+  },
+  "welcomeBack": "Welcome Back, {name} 👋",
+  "subtitle": "Let’s turn your numbers into insights.",
+  "createdProjects": "Created Projects",
+  "generatedReports": "Generated Reports",
+  "projects": "Projects",
+  "reports": "Reports"
+}

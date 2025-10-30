@@ -1,0 +1,40 @@
+{
+  "sidebar": {
+    "sections": {
+      "operations": "العمليات والتحليلات",
+      "platform": "إدارة المنصة",
+      "workspace": "مساحة العمل",
+      "account": "الحساب"
+    },
+    "items": {
+      "home": "الصفحة الرئيسية",
+      "notifications": "مركز الإشعارات",
+      "analytics": "تحليلات",
+      "templateLibrary": "مكتبة القوالب",
+      "templates": "القوالب",
+      "plans": "الخطط",
+      "manageUsers": "إدارة المستخدمين",
+      "serviceRequests": "طلبات الخدمة",
+      "projects": "المشاريع",
+      "subscriptions": "اشتراكات",
+      "support": "الدعم",
+      "reports": "التقارير",
+      "profile": "الملف الشخصي"
+    }
+  },
+  "breadcrumbs": {
+      "home": "الصفحة الرئيسية",
+      "notifications": "مركز الإشعارات",
+      "analytics": "تحليلات",
+      "templateLibrary": "مكتبة القوالب",
+      "templates": "القوالب",
+      "plans": "الخطط",
+      "manageUsers": "إدارة المستخدمين",
+      "serviceRequests": "طلبات الخدمة",
+      "projects": "المشاريع",
+      "subscriptions": "اشتراكات",
+      "support": "الدعم",
+      "profile": "الملف الشخصي"
+  }
+   
+}

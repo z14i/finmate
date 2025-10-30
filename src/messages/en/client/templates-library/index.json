@@ -1,0 +1,34 @@
+{
+    "title":"Browse Financial Templates",
+    "description": "Choose from exprt-built to start your project",
+    "buttons": {
+        "useTemplate": "Use Template",
+        "viewTemplate": "View Template"
+    },
+    "searchPlaceholder": "Search templates",
+    "empty": {
+        "title": "No templates available",
+        "description": "Choose from expert-built to start your project"
+    },
+    "actions": {
+        "duplicate": "Duplicate",
+        "edit": "Edit",
+        "delete": "Delete",
+        "history": "History"
+    },
+    "editTemplate": "Edit Template",
+    "editTemplateDescription": "Edit the name of the template",
+    "enterTemplateName": "Enter template name",
+    "name": "Name",
+    "saveChanges": "Save Changes",
+    "updating": "Updating",
+    "confirmTitle": "Delete Template",
+    "modified": "Modified",
+    "confirmDescription": "Are you sure you want to delete the template {name}?",
+    "cancel": "Cancel",
+    "deleteTemplate": "Delete Template",
+    "deleting": "Deleting",
+    "cards": {
+        "models": "Models"
+    }
+}

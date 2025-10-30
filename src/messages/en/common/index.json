@@ -1,0 +1,41 @@
+{
+  "sidebar": {
+    "sections": {
+      "operations": "Operations & Insights",
+      "platform": "Platform Management",
+      "workspace": "Workspace",
+      "account": "Account"
+    },
+    "items": {
+      "home": "Home",
+      "templateLibrary": "Template Library",
+      "reports": "Reports",
+      "notifications": "Notification Hub",
+      "analytics": "Analytics",
+      "templates": "Templates",
+      "plans": "Plans",
+      "manageUsers": "Manage Users",
+      "projects": "Projects",
+      "serviceRequests": "Service Requests",
+      "subscriptions": "Subscriptions",
+      "support": "Support",
+      "profile": "Profile"
+    }
+  },
+  "breadcrumbs": {
+      "home": "Home",
+      "templateLibrary": "Template Library",
+      "reports": "Reports",
+      "notifications": "Notification Hub",
+      "analytics": "Analytics",
+      "templates": "Templates",
+      "plans": "Plans",
+      "manageUsers": "Manage Users",
+      "projects": "Projects",
+      "serviceRequests": "Service Requests",
+      "subscriptions": "Subscriptions",
+      "support": "Support",
+      "profile": "Profile"
+  }
+  
+}

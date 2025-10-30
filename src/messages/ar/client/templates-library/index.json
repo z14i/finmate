@@ -1,0 +1,34 @@
+{
+  "title": " تصفح النماذج المالية المتاحة ",
+  "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء",
+  "buttons": {
+    "useTemplate": "استخدم هذا القالب",
+    "viewTemplate": "عرض القالب"
+  },
+  "searchPlaceholder": "ابحث عن النماذج",
+  "empty": {
+    "title": "لا يوجد نماذج متاحة",
+    "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء"
+  },
+  "actions": {
+    "duplicate": "تكرار",
+    "edit": "تحرير",
+    "delete": "حذف",
+    "history": "تاريخ"
+  },
+  "editTemplate": "تحرير النموذج",
+  "editTemplateDescription": "تحرير اسم النموذج",
+  "enterTemplateName": "أدخل اسم النموذج",
+  "name": "الاسم",
+  "saveChanges": "حفظ التغييرات",
+  "updating": "جاري التحديث",
+  "modified": "معدل",
+  "confirmTitle": "حذف نموذج",
+  "confirmDescription": "هل أنت متأكد من أنك تريد حذف النموذج {name}؟",
+  "cancel": "إلغاء",
+  "deleteTemplate": "حذف النموذج",
+  "deleting": "جاري الحذف",
+  "cards": {
+    "models": "نماذج"
+  }
+}

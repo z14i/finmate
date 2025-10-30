@@ -1,0 +1,246 @@
+{
+  "common": {
+    "sidebar": {
+      "sections": {
+        "operations": "العمليات والتحليلات",
+        "platform": "إدارة المنصة",
+        "workspace": "مساحة العمل",
+        "account": "الحساب"
+      },
+      "items": {
+        "home": "الصفحة الرئيسية",
+        "notifications": "مركز الإشعارات",
+        "analytics": "تحليلات",
+        "templateLibrary": "مكتبة القوالب",
+        "templates": "القوالب",
+        "plans": "الخطط",
+        "manageUsers": "إدارة المستخدمين",
+        "serviceRequests": "طلبات الخدمة",
+        "projects": "المشاريع",
+        "subscriptions": "اشتراكات",
+        "support": "الدعم",
+        "reports": "التقارير",
+        "profile": "الملف الشخصي"
+      }
+    },
+    "breadcrumbs": {
+      "home": "الصفحة الرئيسية",
+      "notifications": "مركز الإشعارات",
+      "analytics": "تحليلات",
+      "templateLibrary": "مكتبة القوالب",
+      "templates": "القوالب",
+      "plans": "الخطط",
+      "manageUsers": "إدارة المستخدمين",
+      "serviceRequests": "طلبات الخدمة",
+      "projects": "المشاريع",
+      "subscriptions": "اشتراكات",
+      "support": "الدعم",
+      "profile": "الملف الشخصي"
+    }
+  },
+  "admin": {
+    "analytics": {
+      "title": "تحليلات",
+      "description": "إنشاء وإدارة جميع نماذج النمذجة المالية عبر المنصة."
+    },
+    "templates": {
+      "title": "القوالب",
+      "description": "إنشاء وإدارة جميع نماذج النمذجة المالية عبر المنصة."
+    }
+  },
+  "client": {
+    "dashboard": {
+      "jumpBackIn": {
+        "title": "تابع من حيث توقفت",
+        "description": "اعثر على القوالب التي استخدمتها مؤخرًا هنا"
+      },
+      "templateRecommendations": {
+        "title": "توصيات القوالب",
+        "description": "اختر من القوالب المصممة من قبل الخبراء لبدء مشروعك."
+      },
+      "breadcrumbs": {
+        "home": "الرئيسية"
+      },
+      "welcomeBack": "مرحباً بعودتك، {name} 👋",
+      "subtitle": "دعنا نحول أرقامك إلى رؤى.",
+      "createdProjects": "المشاريع المنشأة",
+      "generatedReports": "التقارير المُنشأة",
+      "projects": "المشاريع",
+      "reports": "التقارير"
+    },
+    "profile": {
+      "account": {
+        "title": "إدارة حسابك ⚙️",
+        "description": "قم بإدارة إعدادات حسابك وتفضيلاتك وأمانك من مكان واحد.",
+        "firstName": "الاسم الأول",
+        "firstNamePlaceholder": "محمد",
+        "lastName": "الاسم الأخير",
+        "lastNamePlaceholder": "الزعبي",
+        "phoneNumber": "رقم الهاتف",
+        "phoneNumberPlaceholder": "أدخل رقم الهاتف",
+        "phoneNumberDescription": "يرجى إدخال رقم هاتف نشط",
+        "workPosition": "المسمى الوظيفي",
+        "workPositionPlaceholder": "مهندس برمجيات",
+        "company": "الشركة",
+        "companyPlaceholder": "شركة التقنية",
+        "updateButton": "تحديث الحساب",
+        "updating": "جاري التحديث...",
+        "loading": "جاري تحميل معلومات الحساب...",
+        "success": "تم تحديث الحساب بنجاح",
+        "validation": {
+          "firstNameMin": "يجب أن لا يقل الاسم الأول عن حرفين.",
+          "lastNameMin": "يجب أن لا يقل الاسم الأخير عن حرفين.",
+          "phoneNumberValid": "يرجى إدخال رقم هاتف صحيح.",
+          "workPositionMin": "يجب أن لا يقل المسمى الوظيفي عن حرفين.",
+          "companyMin": "يجب أن لا يقل اسم الشركة عن حرفين."
+        }
+      },
+      "security": {
+        "title": "تغيير كلمة المرور 🔒",
+        "description": "حافظ على أمان حسابك باستخدام كلمة مرور قوية وفريدة.",
+        "currentPassword": "كلمة المرور الحالية",
+        "currentPasswordPlaceholder": "أدخل كلمة المرور الحالية",
+        "newPassword": "كلمة المرور الجديدة",
+        "newPasswordPlaceholder": "أدخل كلمة المرور الجديدة",
+        "newPasswordDescription": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل وتحتوي على أحرف كبيرة وصغيرة وأرقام.",
+        "confirmPassword": "تأكيد كلمة المرور الجديدة",
+        "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور الجديدة",
+        "updateButton": "تحديث كلمة المرور",
+        "updating": "جاري التحديث...",
+        "success": "تم تحديث كلمة المرور بنجاح",
+        "validation": {
+          "currentPasswordRequired": "كلمة المرور الحالية مطلوبة.",
+          "passwordMin": "يجب أن تكون كلمة المرور الجديدة 8 أحرف على الأقل.",
+          "confirmPasswordRequired": "يرجى تأكيد كلمة المرور.",
+          "passwordsMismatch": "كلمتا المرور غير متطابقتين."
+        }
+      },
+      "Account": "الحساب",
+      "Security": "الأمان",
+      "title": "إدارة حسابك ⚙️",
+      "description": "قم بإدارة إعدادات حسابك وتفضيلاتك وأمانك من مكان واحد."
+    },
+    "projects": {
+      "title": "المشاريع",
+      "description": "تمثل هذه المساحة المكان المخصص لحفظ مشاريعك.",
+      "empty": {
+        "title": "لا يوجد مشاريع",
+        "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء",
+        "button": "استعراض القوالب"
+      },
+      "buttons": {
+        "newProject": "إنشاء مشروع جديد",
+        "cancel": "إلغاء",
+        "createProject": "إنشاء المشروع",
+        "updateProject": "تحديث المشروع"
+      },
+      "formTitle": {
+        "createNew": "إنشاء مشروع جديد",
+        "updateProject": "تحديث المشروع"
+      },
+      "labels": {
+        "projectName": "اسم المشروع",
+        "label": "التصنيفات",
+        "projectDescription": "وصف المشروع",
+        "cashFlow": "التدفق النقدي",
+        "investor": "المستثمر",
+        "finance": "التمويل",
+        "planning": "التخطيط",
+        "analysis": "التحليل",
+        "reporting": "إعداد التقارير",
+        "strategy": "الاستراتيجية"
+      },
+      "placeholders": {
+        "projectName": "أدخل اسم المشروع",
+        "label": "اختر التصنيفات",
+        "projectDescription": "أدخل وصف المشروع"
+      },
+      "validation": {
+        "required": "هذا الحقل مطلوب",
+        "minLength": "يجب أن يكون على الأقل {min} أحرف",
+        "maxLength": "يجب أن يكون أقل من {max} حرف",
+        "minLabels": "مطلوب تصنيف واحد على الأقل",
+        "maxLabels": "الحد الأقصى {max} تصنيفات",
+        "projectName": {
+          "required": "اسم المشروع مطلوب",
+          "minLength": "يجب أن يكون اسم المشروع على الأقل {min} أحرف",
+          "maxLength": "يجب أن يكون اسم المشروع أقل من {max} حرف"
+        },
+        "description": {
+          "minLength": "يجب أن يكون الوصف على الأقل {min} أحرف",
+          "maxLength": "يجب أن يكون الوصف أقل من {max} حرف"
+        }
+      },
+      "card": {
+        "edit": "تعديل",
+        "duplicate": "نسخ",
+        "delete": "حذف",
+        "deleting": "جارٍ الحذف...",
+        "deleteProject": "حذف المشروع",
+        "cancel": "إلغاء",
+        "confirmTitle": "هل أنت متأكد أنك تريد حذف هذا المشروع؟",
+        "confirmDescription": "لا يمكن التراجع عن هذا الإجراء. سيتم حذف المشروع \"{name}\" وجميع بياناته بشكل دائم.",
+        "deleteSuccess": "تم حذف المشروع بنجاح",
+        "deleteError": "فشل في حذف المشروع",
+        "unexpectedError": "حدث خطأ غير متوقع",
+        "cashFlow": "التدفق النقدي",
+        "investor": "مستثمر",
+        "finance": "التمويل",
+        "planning": "التخطيط",
+        "analysis": "التحليل",
+        "reporting": "إعداد التقارير",
+        "strategy": "الاستراتيجية"
+      },
+      "assignTemplate": {
+        "useTemplate": "استخدام القالب",
+        "selectTemplate": "اختر قالبًا",
+        "templateName": "اسم القالب",
+        "templateNamePlaceholder": "أدخل اسم القالب...",
+        "loadingTemplates": "جاري تحميل القوالب...",
+        "submit": "إضافة إلى المشروع واستخدامه",
+        "adding": "جاري الإضافة إلى المشروع...",
+        "validation": {
+          "selectTemplate": "يرجى اختيار قالب",
+          "requiredTemplateName": "اسم القالب مطلوب",
+          "minLength": "يجب أن يكون اسم القالب 3 أحرف على الأقل",
+          "maxLength": "اسم القالب طويل جدًا",
+          "invalidCharacters": "يمكن أن يحتوي اسم القالب على أحرف وأرقام ومسافات وشرطات فقط"
+        }
+      }
+    },
+    "templates-library": {
+      "title": " تصفح النماذج المالية المتاحة ",
+      "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء",
+      "buttons": {
+        "useTemplate": "استخدم هذا القالب",
+        "viewTemplate": "عرض القالب"
+      },
+      "searchPlaceholder": "ابحث عن النماذج",
+      "empty": {
+        "title": "لا يوجد نماذج متاحة",
+        "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء"
+      },
+      "actions": {
+        "duplicate": "تكرار",
+        "edit": "تحرير",
+        "delete": "حذف",
+        "history": "تاريخ"
+      },
+      "editTemplate": "تحرير النموذج",
+      "editTemplateDescription": "تحرير اسم النموذج",
+      "enterTemplateName": "أدخل اسم النموذج",
+      "name": "الاسم",
+      "saveChanges": "حفظ التغييرات",
+      "updating": "جاري التحديث",
+      "modified": "معدل",
+      "confirmTitle": "حذف نموذج",
+      "confirmDescription": "هل أنت متأكد من أنك تريد حذف النموذج {name}؟",
+      "cancel": "إلغاء",
+      "deleteTemplate": "حذف النموذج",
+      "deleting": "جاري الحذف",
+      "cards": {
+        "models": "نماذج"
+      }
+    }
+  }
+}

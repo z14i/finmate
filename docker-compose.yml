@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ghcr.io/rafik-hafri/finmate/finmate-app:latest
+    container_name: finmate-app
+    working_dir: /app
+    ports:
+      - "3002:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL
+    command: ["npm", "run", "start"]

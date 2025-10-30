@@ -1,0 +1,53 @@
+{
+  "account": {
+    "title": "User Information",
+    "description": "Keep your account information up to date.",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "John",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Doe",
+    "phoneNumber": "Phone Number",
+    "phoneNumberPlaceholder": "Enter a phone number",
+    "phoneNumberDescription": "Enter a phone number",
+    "workPosition": "Work Position",
+    "workPositionPlaceholder": "Software Engineer",
+    "company": "Company",
+    "companyPlaceholder": "Tech Company Inc.",
+    "updateButton": "Update Account",
+    "updating": "Updating...",
+    "loading": "Loading account information...",
+    "success": "Account updated successfully",
+    "validation": {
+      "firstNameMin": "First name must be at least 2 characters.",
+      "lastNameMin": "Last name must be at least 2 characters.",
+      "phoneNumberValid": "Please enter a valid phone number.",
+      "workPositionMin": "Work position must be at least 2 characters.",
+      "companyMin": "Company name must be at least 2 characters."
+    }
+  },
+  "security": {
+    "title": "Change Your Password",
+    "description": "Keep your account secure by using a strong, unique password.",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Enter your current password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter your new password",
+    "newPasswordDescription": "Password must be at least 8 characters with uppercase, lowercase, and numbers.",
+    "confirmPassword": "Confirm New Password",
+    "confirmPasswordPlaceholder": "Confirm your new password",
+    "updateButton": "Update Password",
+    "updating": "Updating...",
+    "success": "Password updated successfully",
+    "validation": {
+      "currentPasswordRequired": "Current password is required.",
+      "passwordMin": "New password must be at least 8 characters.",
+      "confirmPasswordRequired": "Please confirm your password.",
+      "passwordsMismatch": "Passwords don't match."
+    }
+  },
+  "Account": "Account",
+  "Security": "Security",
+  "title": "Manage Your Account ⚙️",
+  "description": "Manage your account settings, preferences, and security settings in one place."
+
+}

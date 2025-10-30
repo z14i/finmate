@@ -1,0 +1,247 @@
+{
+  "common": {
+    "sidebar": {
+      "sections": {
+        "operations": "Operations & Insights",
+        "platform": "Platform Management",
+        "workspace": "Workspace",
+        "account": "Account"
+      },
+      "items": {
+        "home": "Home",
+        "templateLibrary": "Template Library",
+        "reports": "Reports",
+        "notifications": "Notification Hub",
+        "analytics": "Analytics",
+        "templates": "Templates",
+        "plans": "Plans",
+        "manageUsers": "Manage Users",
+        "projects": "Projects",
+        "serviceRequests": "Service Requests",
+        "subscriptions": "Subscriptions",
+        "support": "Support",
+        "profile": "Profile"
+      }
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "templateLibrary": "Template Library",
+      "reports": "Reports",
+      "notifications": "Notification Hub",
+      "analytics": "Analytics",
+      "templates": "Templates",
+      "plans": "Plans",
+      "manageUsers": "Manage Users",
+      "projects": "Projects",
+      "serviceRequests": "Service Requests",
+      "subscriptions": "Subscriptions",
+      "support": "Support",
+      "profile": "Profile"
+    }
+  },
+  "admin": {
+    "analytics": {
+      "title": "Analytics",
+      "description": "Create and manage all financial model templates across the platform."
+    },
+    "templates": {
+      "title": "Templates",
+      "description": "Create and manage all financial model templates across the platform."
+    }
+  },
+  "client": {
+    "dashboard": {
+      "jumpBackIn": {
+        "title": "Jump Back In",
+        "description": "Find your recent used templates here"
+      },
+      "templateRecommendations": {
+        "title": "Templates Recommendations",
+        "description": "Choose from expert-built templates to start your project."
+      },
+      "breadcrumbs": {
+        "home": "Home"
+      },
+      "welcomeBack": "Welcome Back, {name} 👋",
+      "subtitle": "Let’s turn your numbers into insights.",
+      "createdProjects": "Created Projects",
+      "generatedReports": "Generated Reports",
+      "projects": "Projects",
+      "reports": "Reports"
+    },
+    "profile": {
+      "account": {
+        "title": "User Information",
+        "description": "Keep your account information up to date.",
+        "firstName": "First Name",
+        "firstNamePlaceholder": "John",
+        "lastName": "Last Name",
+        "lastNamePlaceholder": "Doe",
+        "phoneNumber": "Phone Number",
+        "phoneNumberPlaceholder": "Enter a phone number",
+        "phoneNumberDescription": "Enter a phone number",
+        "workPosition": "Work Position",
+        "workPositionPlaceholder": "Software Engineer",
+        "company": "Company",
+        "companyPlaceholder": "Tech Company Inc.",
+        "updateButton": "Update Account",
+        "updating": "Updating...",
+        "loading": "Loading account information...",
+        "success": "Account updated successfully",
+        "validation": {
+          "firstNameMin": "First name must be at least 2 characters.",
+          "lastNameMin": "Last name must be at least 2 characters.",
+          "phoneNumberValid": "Please enter a valid phone number.",
+          "workPositionMin": "Work position must be at least 2 characters.",
+          "companyMin": "Company name must be at least 2 characters."
+        }
+      },
+      "security": {
+        "title": "Change Your Password",
+        "description": "Keep your account secure by using a strong, unique password.",
+        "currentPassword": "Current Password",
+        "currentPasswordPlaceholder": "Enter your current password",
+        "newPassword": "New Password",
+        "newPasswordPlaceholder": "Enter your new password",
+        "newPasswordDescription": "Password must be at least 8 characters with uppercase, lowercase, and numbers.",
+        "confirmPassword": "Confirm New Password",
+        "confirmPasswordPlaceholder": "Confirm your new password",
+        "updateButton": "Update Password",
+        "updating": "Updating...",
+        "success": "Password updated successfully",
+        "validation": {
+          "currentPasswordRequired": "Current password is required.",
+          "passwordMin": "New password must be at least 8 characters.",
+          "confirmPasswordRequired": "Please confirm your password.",
+          "passwordsMismatch": "Passwords don't match."
+        }
+      },
+      "Account": "Account",
+      "Security": "Security",
+      "title": "Manage Your Account ⚙️",
+      "description": "Manage your account settings, preferences, and security settings in one place."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "This is the space where your projects are stored",
+      "empty": {
+        "title": "No projects",
+        "description": "Choose a template below to begin",
+        "button": "Browse templates"
+      },
+      "buttons": {
+        "newProject": "Create New Project",
+        "cancel": "Cancel",
+        "createProject": "Create project",
+        "updateProject": "Update project"
+      },
+      "formTitle": {
+        "createNew": "Create New Project",
+        "updateProject": "Update Project"
+      },
+      "labels": {
+        "projectName": "Project Name",
+        "label": "Label",
+        "projectDescription": "Project Description",
+        "cashFlow": "Cash Flow",
+        "investor": "Investor",
+        "finance": "Finance",
+        "planning": "Planning",
+        "analysis": "Analysis",
+        "reporting": "Reporting",
+        "strategy": "Strategy"
+      },
+      "placeholders": {
+        "projectName": "Enter project name",
+        "label": "Select labels",
+        "projectDescription": "Enter project description"
+      },
+      "validation": {
+        "required": "This field is required",
+        "minLength": "Must be at least {min} characters",
+        "maxLength": "Must be less than {max} characters",
+        "minLabels": "At least one label is required",
+        "maxLabels": "Maximum {max} labels allowed",
+        "projectName": {
+          "required": "Project name is required",
+          "minLength": "Project name must be at least {min} characters",
+          "maxLength": "Project name must be less than {max} characters"
+        },
+        "description": {
+          "minLength": "Description must be at least {min} characters",
+          "maxLength": "Description must be less than {max} characters"
+        }
+      },
+      "card": {
+        "edit": "Edit",
+        "duplicate": "Duplicate",
+        "delete": "Delete",
+        "deleting": "Deleting...",
+        "deleteProject": "Delete Project",
+        "cancel": "Cancel",
+        "confirmTitle": "Are you sure you want to delete this project?",
+        "confirmDescription": "This action cannot be undone. This will permanently delete the project \"{name}\" and all of its data.",
+        "deleteSuccess": "Project deleted successfully",
+        "deleteError": "Failed to delete project",
+        "unexpectedError": "An unexpected error occurred",
+        "cashFlow": "Cash Flow",
+        "investor": "Investor",
+        "finance": "Finance",
+        "planning": "Planning",
+        "analysis": "Analysis",
+        "reporting": "Reporting",
+        "strategy": "Strategy"
+      },
+      "assignTemplate": {
+        "useTemplate": "Use Template",
+        "selectTemplate": "Select a template",
+        "templateName": "Template name",
+        "templateNamePlaceholder": "Enter template name...",
+        "loadingTemplates": "Loading templates...",
+        "submit": "Add to project and use",
+        "adding": "Adding to project...",
+        "validation": {
+          "selectTemplate": "Please select a template",
+          "requiredTemplateName": "Template name is required",
+          "minLength": "Template name must be at least 3 characters",
+          "maxLength": "Template name is too long",
+          "invalidCharacters": "Template name can only contain letters, numbers, spaces, hyphens, and underscores"
+        }
+      }
+    },
+    "templates-library": {
+      "title": "Browse Financial Templates",
+      "description": "Choose from exprt-built to start your project",
+      "buttons": {
+        "useTemplate": "Use Template",
+        "viewTemplate": "View Template"
+      },
+      "searchPlaceholder": "Search templates",
+      "empty": {
+        "title": "No templates available",
+        "description": "Choose from expert-built to start your project"
+      },
+      "actions": {
+        "duplicate": "Duplicate",
+        "edit": "Edit",
+        "delete": "Delete",
+        "history": "History"
+      },
+      "editTemplate": "Edit Template",
+      "editTemplateDescription": "Edit the name of the template",
+      "enterTemplateName": "Enter template name",
+      "name": "Name",
+      "saveChanges": "Save Changes",
+      "updating": "Updating",
+      "confirmTitle": "Delete Template",
+      "modified": "Modified",
+      "confirmDescription": "Are you sure you want to delete the template {name}?",
+      "cancel": "Cancel",
+      "deleteTemplate": "Delete Template",
+      "deleting": "Deleting",
+      "cards": {
+        "models": "Models"
+      }
+    }
+  }
+}

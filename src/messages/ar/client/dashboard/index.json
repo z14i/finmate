@@ -1,0 +1,19 @@
+{
+  "jumpBackIn": {
+    "title": "تابع من حيث توقفت",
+    "description": "اعثر على القوالب التي استخدمتها مؤخرًا هنا"
+  },
+  "templateRecommendations": {
+    "title": "توصيات القوالب",
+    "description": "اختر من القوالب المصممة من قبل الخبراء لبدء مشروعك."
+  },
+  "breadcrumbs": {
+    "home": "الرئيسية"
+  },
+  "welcomeBack": "مرحباً بعودتك، {name} 👋",
+  "subtitle": "دعنا نحول أرقامك إلى رؤى.",
+  "createdProjects": "المشاريع المنشأة",
+  "generatedReports": "التقارير المُنشأة",
+  "projects": "المشاريع",
+  "reports": "التقارير"
+}

@@ -1,0 +1,88 @@
+{
+  "title": "المشاريع",
+  "description": "تمثل هذه المساحة المكان المخصص لحفظ مشاريعك.",
+  "empty": {
+    "title": "لا يوجد مشاريع",
+    "description": "ابدأ مشروعك من خلال اختيار نموذج مصمم بعناية من قبل الخبراء",
+    "button": "استعراض القوالب"
+  },
+  "buttons": {
+    "newProject": "إنشاء مشروع جديد",
+    "cancel": "إلغاء",
+    "createProject": "إنشاء المشروع",
+    "updateProject": "تحديث المشروع"
+  },
+  "formTitle": {
+    "createNew": "إنشاء مشروع جديد",
+    "updateProject": "تحديث المشروع"
+  },
+  "labels": {
+    "projectName": "اسم المشروع",
+    "label": "التصنيفات",
+    "projectDescription": "وصف المشروع",
+    "cashFlow": "التدفق النقدي",
+    "investor": "المستثمر",
+    "finance": "التمويل",
+    "planning": "التخطيط",
+    "analysis": "التحليل",
+    "reporting": "إعداد التقارير",
+    "strategy": "الاستراتيجية"
+  },
+  "placeholders": {
+    "projectName": "أدخل اسم المشروع",
+    "label": "اختر التصنيفات",
+    "projectDescription": "أدخل وصف المشروع"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب",
+    "minLength": "يجب أن يكون على الأقل {min} أحرف",
+    "maxLength": "يجب أن يكون أقل من {max} حرف",
+    "minLabels": "مطلوب تصنيف واحد على الأقل",
+    "maxLabels": "الحد الأقصى {max} تصنيفات",
+    "projectName": {
+      "required": "اسم المشروع مطلوب",
+      "minLength": "يجب أن يكون اسم المشروع على الأقل {min} أحرف",
+      "maxLength": "يجب أن يكون اسم المشروع أقل من {max} حرف"
+    },
+    "description": {
+      "minLength": "يجب أن يكون الوصف على الأقل {min} أحرف",
+      "maxLength": "يجب أن يكون الوصف أقل من {max} حرف"
+    }
+  },
+  "card": {
+    "edit": "تعديل",
+    "duplicate": "نسخ",
+    "delete": "حذف",
+    "deleting": "جارٍ الحذف...",
+    "deleteProject": "حذف المشروع",
+    "cancel": "إلغاء",
+    "confirmTitle": "هل أنت متأكد أنك تريد حذف هذا المشروع؟",
+    "confirmDescription": "لا يمكن التراجع عن هذا الإجراء. سيتم حذف المشروع \"{name}\" وجميع بياناته بشكل دائم.",
+    "deleteSuccess": "تم حذف المشروع بنجاح",
+    "deleteError": "فشل في حذف المشروع",
+    "unexpectedError": "حدث خطأ غير متوقع",
+    "cashFlow": "التدفق النقدي",
+    "investor": "مستثمر",
+    "finance": "التمويل",
+    "planning": "التخطيط",
+    "analysis": "التحليل",
+    "reporting": "إعداد التقارير",
+    "strategy": "الاستراتيجية"
+  },
+  "assignTemplate": {
+    "useTemplate": "استخدام القالب",
+    "selectTemplate": "اختر قالبًا",
+    "templateName": "اسم القالب",
+    "templateNamePlaceholder": "أدخل اسم القالب...",
+    "loadingTemplates": "جاري تحميل القوالب...",
+    "submit": "إضافة إلى المشروع واستخدامه",
+    "adding": "جاري الإضافة إلى المشروع...",
+    "validation": {
+      "selectTemplate": "يرجى اختيار قالب",
+      "requiredTemplateName": "اسم القالب مطلوب",
+      "minLength": "يجب أن يكون اسم القالب 3 أحرف على الأقل",
+      "maxLength": "اسم القالب طويل جدًا",
+      "invalidCharacters": "يمكن أن يحتوي اسم القالب على أحرف وأرقام ومسافات وشرطات فقط"
+    }
+  }
+}
