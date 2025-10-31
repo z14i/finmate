@@ -136,8 +136,8 @@ export const revenueCapexAssumptionsSchema = z.object({
     aspect: z.string().min(1, "Aspect name is required"),
     amount: z.string().min(1, "Amount is required").refine((val) => {
       const num = Number(val)
-      return !isNaN(num) && num >= 0
-    }, "Must be a valid positive number")
+      return !isNaN(num)
+    }, "Must be a valid number")
   })).min(1, "At least one capital expenditure assumption is required"),
   unitSalesGrowth: z.array(z.object({
     year: z.string(),
@@ -150,16 +150,16 @@ export const revenueCapexAssumptionsSchema = z.object({
     productName: z.string(),
     bestScenario: z.string().min(1, "Best scenario is required").refine((val) => {
       const num = Number(val)
-      return !isNaN(num) && num >= 0
-    }, "Must be a valid positive number"),
+      return !isNaN(num)
+    }, "Must be a valid number"),
     normalScenario: z.string().min(1, "Normal scenario is required").refine((val) => {
       const num = Number(val)
-      return !isNaN(num) && num >= 0
-    }, "Must be a valid positive number"),
+      return !isNaN(num)
+    }, "Must be a valid number"),
     worstScenario: z.string().min(1, "Worst scenario is required").refine((val) => {
       const num = Number(val)
-      return !isNaN(num) && num >= 0
-    }, "Must be a valid positive number")
+      return !isNaN(num)
+    }, "Must be a valid number")
   }))
 })
 
@@ -180,8 +180,8 @@ export const financialPerformanceYearlySchema = z.object({
       year: z.string(),
       value: z.string().refine((val) => {
         const num = Number(val)
-        return !isNaN(num) && num >= 0
-      }, "Must be a valid positive number")
+        return !isNaN(num)
+      }, "Must be a valid number")
     }))
   })).min(1, "At least one cost item is required"),
   expenses: z.array(z.object({
@@ -190,8 +190,8 @@ export const financialPerformanceYearlySchema = z.object({
       year: z.string(),
       value: z.string().refine((val) => {
         const num = Number(val)
-        return !isNaN(num) && num >= 0
-      }, "Must be a valid positive number")
+        return !isNaN(num)
+      }, "Must be a valid number")
     }))
   })).min(1, "At least one expense item is required")
 })

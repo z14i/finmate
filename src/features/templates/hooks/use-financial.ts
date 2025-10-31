@@ -152,7 +152,7 @@ export const useFinancial = (templateData?: any) => {
 
         // Initialize years if configuration exists
         if (reportSettings?.baseYear && reportSettings?.forecastingPeriod) {
-            const historicalPeriod = reportSettings.historicalPeriod || 0; // Default to 0 for feasibility model
+            const historicalPeriod = reportSettings.historicalPeriod ; // Default to 0 for feasibility model
             initializeYearsFromConfig(reportSettings.baseYear, historicalPeriod, reportSettings.forecastingPeriod);
         }
 

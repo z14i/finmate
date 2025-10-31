@@ -174,15 +174,15 @@ export const RevenueCapexAssumptionsModule = forwardRef<
             columns: forecastingYears,
             capExAssumptions: formData.capExAssumptions.map((item) => ({
               aspect: item.aspect,
-              amount: Number(item.amount) || 0,
+              amount: Number(item.amount) ,
             })),
             unitSalesGrowth: formData.unitSalesGrowth.map(
-              (item) => Number(item.value) || 0
+              (item) => Number(item.value) 
             ),
             firstYearSells: formData.firstYearSells.map((item) => ({
-              bestScenario: Number(item.bestScenario) || 0,
-              normalScenario: Number(item.normalScenario) || 0,
-              worstScenario: Number(item.worstScenario) || 0,
+              bestScenario: Number(item.bestScenario) ,
+              normalScenario: Number(item.normalScenario) ,
+              worstScenario: Number(item.worstScenario) ,
             })),
           };
 
