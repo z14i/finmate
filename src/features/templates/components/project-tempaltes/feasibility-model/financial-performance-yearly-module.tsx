@@ -214,17 +214,17 @@ export const FinancialPerformanceYearlyModule = forwardRef<
           // Convert form data to API format
           const apiData = {
             columns: forecastingYears,
-            taxRate: formData.taxRate.map((item) => Number(item.value) || 0),
+            taxRate: formData.taxRate.map((item) => Number(item.value) ),
             costs: formData.costs.map((cost) => ({
               name: cost.name,
               values: cost.values.map(
-                (valueItem) => Number(valueItem.value) || 0
+                (valueItem) => Number(valueItem.value) 
               ),
             })),
             expenses: formData.expenses.map((expense) => ({
               name: expense.name,
               values: expense.values.map(
-                (valueItem) => Number(valueItem.value) || 0
+                (valueItem) => Number(valueItem.value) 
               ),
             })),
           };

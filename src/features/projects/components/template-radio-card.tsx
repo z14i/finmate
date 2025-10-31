@@ -70,7 +70,7 @@ export function TemplateRadioCard({template, value, isSelected, onSelect}: Templ
                     <div className="flex items-center justify-between text-xs">
                         <span className="text-gray-500">{format(new Date(createdAt), "MMM dd, yyyy")}</span>
                         <Badge variant="outline" className="text-xs font-normal">
-                            {statements?.length || 0} Models
+                            {statements?.length } Models
                         </Badge>
                     </div>
 
